@@ -65,4 +65,4 @@ Copie e cole estes comandos no chat do NotebookLM para simular testes e revisar:
 2.  > *"Gere um resumo executivo em tópicos curtos comparando os objetivos principais e os participantes obrigatórios da Sprint Review versus a Sprint Retrospective."*
 
 ---
-🎨 Desenvolvido por [Seu Nome] para o Desafio de Projeto da DIO.
+🎨 Desenvolvido por Gabriel Crepaldi para o Desafio de Projeto da DIO.
